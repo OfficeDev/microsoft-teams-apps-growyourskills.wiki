@@ -4,9 +4,9 @@ Grow Your Skills is a platform for employees to discover & contribute to project
 
 Key features
 
-	• Exposes employees to opportunities they will enjoy
-	• A learning model that is truly responsive to the needs of your organization
-	• Allows strong alignment between work and interests
+ - Exposes employees to opportunities they will enjoy
+ - A learning model that is truly responsive to the needs of your organization
+ - Allows strong alignment between work and interests
 	
 
 
