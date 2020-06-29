@@ -2,7 +2,7 @@
 
 Grow Your Skills is a platform for employees to discover & contribute to projects or volunteer activities thereby learn new stuff based upon the competencies required and qualifications. The app will encourage your peers/colleagues to work on such side projects which will help them to acquire new skills or master the ones that they already have right within the Microsoft Teams interface
 
-Key features
+## Key features
 
  - Exposes employees to opportunities they will enjoy
  - A learning model that is truly responsive to the needs of your organization
