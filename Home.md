@@ -24,7 +24,9 @@ The app workflow is described below:
 6. Configure the tab in a Channel filtered based on tags to look for any projects that are based on the topics or skills relevant to your team
 
 
-[Mockups Placeholder]
+[[/Images/Discover_projects.png|Discover projects]]
+[[/Images/Skills_acquired.png|Acquired Skills]]
+[[/Images/Messaging_extension.png|Messaging extension]]
 
 - [Solution overview](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills/wiki/Solution-Overview)
 
