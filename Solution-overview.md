@@ -1,7 +1,9 @@
 
 [[/Images/ArchitectureDiagram.png|Architecture diagram]]
 
-**Bot:** This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). Grow is a BOT that  builds a competitive environment in the team for employees to actively participate and contribute through leaderboard. Drive engagement and participation by sharing new opportunities in the channel.
+**Bot Application** 
+
+This is a web application built using the [Bot Framework SDK v4 for .NET](https://docs.microsoft.com/en-us/azure/bot-service/bot-service-overview-introduction?view=azure-bot-service-4.0) and [ASP.NET Core 2.1](https://docs.microsoft.com/en-us/aspnet/core/?view=aspnetcore-2.1). Grow is a BOT that  builds a competitive environment in the team for employees to actively participate and contribute through leaderboard. Drive engagement and participation by sharing new opportunities in the channel.
 
 **Azure solution**  
 - The app service implements the bot and messaging extension experience by providing end points for user communication. The app service hosts the react app in order to display posts shared by users through tab. User can add/update and delete projects, join a project and can acquire skills.
