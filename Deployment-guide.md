@@ -11,7 +11,7 @@ To begin, you will need:
  - Azure search service
  - A copy of the Grow Your Skills app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills)
  
-**Step 1: Register Azure Active Directory applications**
+## Step 1: Register Azure Active Directory applications
  - Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instruction on creating a tenant, see Access the portal and create a tenant.)
  - Open the App registrations panel.
  - In the App registrations panel, click New registration.
@@ -67,7 +67,7 @@ You now have an application registered in Microsoft Azure Active Directory.
 		- Client id 1 (use as is): 5e3ce6c0-2b1f-4285-8d4b-75ee78787346
 		- Client id 2 (use as is): 1fec8e78-bce4-4aaf-ab1b-5451cc387264
 
-		![Client Application](/wiki/images/Client_Application.png)
+		[[/Images/Client_Application.png|Client application]]
 		[[/Images/Client_Application.png|Client Application]]
 
 - In the navigation pane, click API permissions to open the API permissions panel. It is a best practice to explicitly set the API permissions for the app.
@@ -78,7 +78,7 @@ You now have an application registered in Microsoft Azure Active Directory.
 		- offline_access
 		- User.Read
 
-**Step 2: Deploy to your Azure subscription**
+## Step 2: Deploy to your Azure subscription
 
  1. Click on the "Deploy to Azure" button below.
 
@@ -122,7 +122,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 - BotId - This is the Microsoft Application ID for the Grow Your Skills.
 - AppDomain - This is the base domain for the Grow Your Skills.
 
-**Step 3: Create the Teams app packages**
+## Step 3: Create the Teams app packages
 
 Create Teams app package:
 1. Open the Manifest\manifest.json file in a text editor.
@@ -141,7 +141,7 @@ Create Teams app package:
 - Name this package growyourskills.zip.
 - Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-**Step 4: Run the apps in Microsoft Teams**
+## Step 4: Run the apps in Microsoft Teams
 1. If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
 3. Install the end-user app (the growyourskills-enduser.zip package) to your users.
