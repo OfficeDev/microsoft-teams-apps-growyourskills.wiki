@@ -14,11 +14,11 @@ This is a web application built using the [Bot Framework SDK v4 for .NET](https:
 **Azure bot service:** Azure bot service is developed using BOT SDK v4. Grow Your Skills web app endpoint is registered as messaging end point in bot registration portal.
 
 **Azure table storage**  
-- Azure table storage is used to store project details and user configuration values. Details are provided in section  [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills/wiki/Data-Stores).
+- Azure table storage is used to store project details and user configuration values. Details are provided in [Data stores](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills/wiki/Data-Stores) section.
 
 **Azure search service** 
 - Leaveraging querying and indexting capabilities of Azure search service for faster retrieval of projects as per user demand. It provides robust queries over indexed data which overcomes query limitation of table storage.
 
-**Application Insights:** Application insights is used for tracking and logging. Details are provided in section [Telemetry](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills/wiki/Telemetry).
+**Application Insights:** Application insights is used for tracking and logging. Details are provided in [Telemetry](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills/wiki/Telemetry) section.
 
 **Data stores:** The web app is using Azure table storage for data storage due to its cost-effective pricing model and providing support for No-SQL data models.
