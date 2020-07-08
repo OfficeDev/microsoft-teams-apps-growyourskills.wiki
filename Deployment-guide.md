@@ -9,7 +9,7 @@ To begin, you will need:
  - Bot channels registration
  - Application Insights
  - Azure search service
- - A copy of the Grow Your Skills app GitHub repo (Git Url)
+ - A copy of the Grow Your Skills app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-apps-growyourskills)
  
 **Step 1: Register Azure Active Directory applications**
  - Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instruction on creating a tenant, see Access the portal and create a tenant.)
@@ -54,7 +54,7 @@ You now have an application registered in Microsoft Azure Active Directory.
 
 - In the navigation pane, click Expose an API to add Application Id URL and Scopes.
 	- Application Id Url : api://{Appname}.azurefd.net/{ClientId}
-	- For Example :(api://sharenow.azurefd.net/da0d070d-7573-450d-a25f-ebe764b83e3a)
+	- For Example :(api://growyourskills.azurefd.net/da0d070d-7573-450d-a25f-ebe764b83e3a)
 		
 		[[/Images/Expose_API.png|Expose API]]
 
@@ -73,7 +73,7 @@ You now have an application registered in Microsoft Azure Active Directory.
 - In the navigation pane, click API permissions to open the API permissions panel. It is a best practice to explicitly set the API permissions for the app.
 	- Click Add a permission to show the Request API permissions pane.
 	- Select Microsoft APIs and Microsoft Graph.
-	- Choose Delegated permissions and make sure the permissions you need are selected. Share Now bot requires these permissions.
+	- Choose Delegated permissions and make sure the permissions you need are selected. Grow Your Skills bot requires these permissions.
 		- openid
 		- offline_access
 		- User.Read
