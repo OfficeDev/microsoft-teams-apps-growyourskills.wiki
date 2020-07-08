@@ -1,28 +1,37 @@
 ## Grow Your Skills App Template
 
-Grow Your Skills is a platform for employees to discover & contribute to projects or volunteer activities thereby learn new stuff based upon the competencies required and qualifications. The app will encourage your peers/colleagues to work on such side projects which will help them to acquire new skills or master the ones that they already have right within the Microsoft Teams interface
+Grow Your Skills is a platform for employees to discover & contribute to gig projects or volunteer activities based on their interest which will help them to acquire new skills or master the one that they already have right inside teams. Also, this gives an opportunity for employees to collaborate and network with like-minded people.
 
-## Key features
+## Business Goals
 
- - Exposes employees to opportunities they will enjoy
- - A learning model that is truly responsive to the needs of your organization
- - Allows strong alignment between work and interests
-	
+
+Employers:
+ 
+* Drive employee engagement and provide an opportunity to network with like-minded people
+* Bring opportunities to support and accelerate employee's career development
+ 
+
+Employees: 
+ 
+* Contribute in Gig projects to acquire new skills and network with other co-workers
+* Opportunity to realize the potential and create more impact
+* Allow actions aligned with the career development aspirations
 
 
 The app workflow is described below:
-1. Discover new side projects that have been created by your peers in the organization
+1. Discover and join new side projects that have been created by your peers in the organization
 
-2. Search for projects of your choice or preference based on tags etc.
+2. Search for projects of your choice or preference based on filters such as skill etc.
 
-3. If a project entry looks interesting , you have the option to join the project and work together with your peers to achieve the common goal
+3. Create projects to request help with specific skills and give opportunity for your co-workers to grow
 
-4. Collaborate using the Messaging extension, share the projects you have created or joined to garner more interest from your peers
+4. View the skills acquired across multiple projects at one place
 
-5. Install the app in a team and set up your monthly or weekly digest as per your preferences to stay updated on any new projects that can be worked on
+5. Endorse team members for skills and send a personal note during project closure
 
 6. Configure the tab in a Channel filtered based on tags to look for any projects that are based on the topics or skills relevant to your team
 
+7. Collaborate using the Messaging extension, share the projects you have created or joined to garner more interest from your peers
 
 [[/Images/Discover_projects.png|Discover projects]]
 [[/Images/Skills_acquired.png|Acquired Skills]]
