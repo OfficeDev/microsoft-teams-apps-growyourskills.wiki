@@ -78,6 +78,11 @@ You now have an application registered in Microsoft Azure Active Directory.
 		- offline_access
 		- User.Read
 
+- At this point, you will have 
+     - Application id (this will be later used to register as bot id during ARM deployment)
+     - Client secret 
+     - Tenant id 
+
 ## Step 2: Deploy to your Azure subscription
 
  1. Click on the "Deploy to Azure" button below.
