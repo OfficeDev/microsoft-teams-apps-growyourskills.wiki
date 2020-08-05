@@ -33,17 +33,17 @@ Register one Azure AD applications in your tenant's directory: for the bot and t
 
 5. Leave the "Redirect URL" field blank.
 
-	[[/Images/multitenant_app_creation.png|Multi-tenant application registration]]
+	[[/Images/multitenant_app_creation.PNG|Multi-tenant application registration]]
 
 6. Click on the "Register" button.
 
 7. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
-	[[/Images/MultitenantAppOverview.png|App regisrations page overview]]
+	[[/Images/MultitenantAppOverview.PNG|App regisrations page overview]]
 
 8. On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select Expires as "Never". Click "Add".
 
-	[[/Images/multitenant_app_secret.png|App secret registration screen]]
+	[[/Images/multitenant_app_secret.PNG|App secret registration screen]]
 
 9. Once the client secret is created, copy its **Value**, please take a note of the secret as it will be required later.
 
@@ -125,7 +125,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 	[[/Images/ImplicitGrant.png|Access token implict grant permission section]] 
 
 9. Under left menu, select **Expose an API** under **Manage**.
-	[[/Images/ExposeAnApiMenu.png)| Expose an API menu section screen]]
+	[[/Images/ExposeAnApiMenu.PNG)| Expose an API menu section screen]]
 
 10. Select the **Set** link to generate the Application ID URI in the form of `api://{BotID}`. Insert your fully qualified domain name (with a forward slash "/" appended to the end) between the double forward slashes and the GUID. The entire ID should have the form of: `api://fully-qualified-domain-name.com/{BotID}`
 
@@ -200,7 +200,7 @@ This step covers the Teams application package creation for teams scope and make
 
 - Make sure that the 3 files are the top level of the ZIP package, with no nested folders.
 
-	[[/Images/manifest-Files-UI.png|Manifest files in explorer]] 
+	[[/Images/manifest-Files-UI.PNG|Manifest files in explorer]] 
 
 ## Step 5: Run the apps in Microsoft Teams
 
